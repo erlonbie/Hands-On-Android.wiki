@@ -5,7 +5,7 @@ A enumeração que define os vários estados durante a configuração do padrão
 
 ![Image](https://github.com/users/erlonbie/projects/4/assets/86542604/0b5eee2f-8cd8-4c62-a12c-5a8bfca1b82e)
 
-Localização: `packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java`
+Path: `packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java`
 
 ### Função de Transição de Estado
 
@@ -13,7 +13,7 @@ A função responsável por gerenciar as transições entre esses estados é a u
 
 ![Image](https://github.com/users/erlonbie/projects/4/assets/86542604/7e33b10a-b3e1-4c47-bbff-9c384472acb4)
 
-Localização: `packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java`
+Path: `packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java`
 
 ## Maquina de estado
 
