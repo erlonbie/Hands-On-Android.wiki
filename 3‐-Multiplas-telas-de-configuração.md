@@ -17,6 +17,9 @@ Path: `packages/apps/Settings/src/com/android/settings/password/ChooseLockPatter
 
 ## Maquina de estado
 
+![image](https://github.com/erlonbie/Hands-On-Android/assets/86542604/a880f4f9-df2e-4e3c-a911-bd1658e8682c)
+
+
 ## Autores: 
 Evandro Salvador: Identificou a enumeração dos estados, a função de transição e fez a máquina de estados.
 Wadrian Araujo: Ajudou a entender o conceito de enumeração e verificou se função de transição estavá correta.
