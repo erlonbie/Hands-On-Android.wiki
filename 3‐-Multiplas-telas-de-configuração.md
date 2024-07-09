@@ -13,7 +13,7 @@ A função responsável por gerenciar as transições entre esses estados é a u
 
 ![Image](https://github.com/users/erlonbie/projects/4/assets/86542604/7e33b10a-b3e1-4c47-bbff-9c384472acb4)
 
-Localização: packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java
+Localização: `packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java`
 
 ## Maquina de estado
 
