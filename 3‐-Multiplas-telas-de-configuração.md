@@ -21,6 +21,6 @@ Path: `packages/apps/Settings/src/com/android/settings/password/ChooseLockPatter
 
 
 ## Autores: 
-Evandro Salvador: Identificou a enumeração dos estados, a função de transição e fez a máquina de estados.
+Evandro Salvador: Identificou a enumeração dos estados, a função de transição, fez a máquina de estados e o relatorio.
 
 Wadrian Araujo: Ajudou a entender o conceito de enumeração e verificou se função de transição estavá correta.
