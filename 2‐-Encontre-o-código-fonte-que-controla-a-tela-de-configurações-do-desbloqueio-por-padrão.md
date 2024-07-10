@@ -26,3 +26,7 @@ private Intent getIntentForUnlockMethod(int quality) {
 }
 ```
 definido na linha 862 do arquivo `packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java`.
+Esse método utiliza um valor de quality para decidir qual activity será utilizada para a tela de desbloqueio.
+O valor de quality é calculado a partir das opções de lockscreen definidos pelo usuário.
+
+### Mostre um print e uma breve descrição da classe que controla a tela de configurações do método de desbloqueio padrão
