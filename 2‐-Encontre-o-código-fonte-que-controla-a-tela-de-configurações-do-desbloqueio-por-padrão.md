@@ -6,7 +6,7 @@ Usando a query `"Choose a new screen lock" file:values/strings.xml`, encontramos
 ```
 no arquivo `packages/apps/Settings/res/values/strings.xml` linha 1591.
 
-Utilizando essa tag encontrada em uma nova query `"lock_settings_picker_update_lock_title" file:.java` encontramos o arquivo `packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java`, e a partir desse arquivo encontramos o controller `packages/apps/Settings/src/com/android/settings/password/ChooseLockGenericController.java`
+Utilizando essa tag encontrada em uma nova query `"lock_settings_picker_update_lock_title" file:.java` encontramos o arquivo `packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java`.
 
 ### Descreva qual é a função que faz a troca de activities
 
@@ -30,3 +30,5 @@ Esse método utiliza um valor de quality para decidir qual activity será utiliz
 O valor de quality é calculado a partir das opções de lockscreen definidos pelo usuário.
 
 ### Mostre um print e uma breve descrição da classe que controla a tela de configurações do método de desbloqueio padrão
+
+A classe responsável pelo controle das telas de desbloqueio é a `packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java`
