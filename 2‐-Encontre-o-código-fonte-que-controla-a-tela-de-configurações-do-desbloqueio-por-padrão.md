@@ -31,4 +31,7 @@ O valor de quality é calculado a partir das opções de lockscreen definidos pe
 
 ### Mostre um print e uma breve descrição da classe que controla a tela de configurações do método de desbloqueio padrão
 
-A classe responsável pelo controle das telas de desbloqueio é a `packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java`
+A classe responsável pelo controle das telas de desbloqueio é a `packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java` e o principal objetivo dessa classe é definir qual activity será utilizada na tela de desbloqueio considerando várias condições como quais métodos de lockscreen o usuário cadastrou atualmente no sistema.
+
+![image](https://github.com/erlonbie/Hands-On-Android/assets/57808599/2cccc398-045e-4ee2-98d0-e5d90785a10a)
+
