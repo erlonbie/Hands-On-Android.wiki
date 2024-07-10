@@ -35,3 +35,10 @@ A classe responsável pelo controle das telas de desbloqueio é a `packages/apps
 
 ![image](https://github.com/erlonbie/Hands-On-Android/assets/57808599/2cccc398-045e-4ee2-98d0-e5d90785a10a)
 
+### Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
+
+Autores: Andre e Erlon.
+
+Andre: Criação de queries para encontrar a classe ChooseLockGeneric.java, escrita do relatório
+
+Erlon: Revisão da classe ChooseLockGeneric.java, visando encontrar os métodos responsaveis pelo controle de activities.
