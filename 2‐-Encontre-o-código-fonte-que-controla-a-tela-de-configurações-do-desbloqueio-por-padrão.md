@@ -25,3 +25,4 @@ private Intent getIntentForUnlockMethod(int quality) {
     return intent;
 }
 ```
+definido na linha 862 do arquivo `packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java`.
