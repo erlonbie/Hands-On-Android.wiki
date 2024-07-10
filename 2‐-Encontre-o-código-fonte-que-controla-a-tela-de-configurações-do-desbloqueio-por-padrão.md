@@ -1,0 +1,27 @@
+### Explique como você descobriu os dois métodos.
+
+Usando a query `"Choose a new screen lock" file:values/strings.xml`, encontramos a string
+```xml
+<string name="lock_settings_picker_update_lock_title">Choose a new screen lock</string>
+```
+no arquivo `packages/apps/Settings/res/values/strings.xml` linha 1591.
+
+Utilizando essa tag encontrada em uma nova query `"lock_settings_picker_update_lock_title" file:.java` encontramos o arquivo `packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java`, e a partir desse arquivo encontramos o controller `packages/apps/Settings/src/com/android/settings/password/ChooseLockGenericController.java`
+
+### Descreva qual é a função que faz a troca de activities
+
+O método responsável pela troca de activities é o
+
+```java
+private Intent getIntentForUnlockMethod(int quality) {
+    Intent intent = null;
+    if (quality >= DevicePolicyManager.PASSWORD_QUALITY_MANAGED) {
+        intent = getLockManagedPasswordIntent(mUserPassword);
+    } else if (quality >= DevicePolicyManager.PASSWORD_QUALITY_NUMERIC) {
+        intent = getLockPasswordIntent(quality);
+    } else if (quality == DevicePolicyManager.PASSWORD_QUALITY_SOMETHING) {
+        intent = getLockPatternIntent();
+    }
+    return intent;
+}
+```
