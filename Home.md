@@ -1,1 +1,1 @@
-Welcome to the Hands-On-Android wiki!
+Página inicial com links para outras páginas:
