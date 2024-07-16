@@ -15,6 +15,12 @@ Página inicial com links para outras páginas:
 - [6.3 ‐ alterar ChooseLockGeneric](https://github.com/erlonbie/Hands-On-Android/wiki/6.3-%E2%80%90-alterar-ChooseLockGeneric)
 - [7 ‐ Integrar as alterações do clone do desbloqueio por padrão](https://github.com/erlonbie/Hands-On-Android/wiki/7-%E2%80%90-Integrar-as-altera%C3%A7%C3%B5es-do-clone-do-desbloqueio-por-padr%C3%A3o)
 
+Autores:
+- André Xavier
+- Erlon Bié
+- Evandro Marinho
+- Evelyn Bessa
+- Wadrian Araújo
 
 
 
