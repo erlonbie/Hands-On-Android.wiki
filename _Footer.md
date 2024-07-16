@@ -1,7 +1,7 @@
 Autores:
 
-André Xavier
-Erlon Bié
-Evelyn Bessa
-Evandro Marinho
-Wadrian Araújo
+- André Xavier
+- Erlon Bié
+- Evandro Marinho
+- Evelyn Bessa
+- Wadrian Araújo
