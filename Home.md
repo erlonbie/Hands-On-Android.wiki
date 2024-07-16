@@ -18,7 +18,7 @@ Página inicial com links para outras páginas:
 Autores:
 - André Xavier
 - Erlon Bié
-- Evandro Marinho
+- Evandro Salvador
 - Evelyn Bessa
 - Wadrian Araújo
 
